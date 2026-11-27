@@ -1,0 +1,133 @@
+{
+  "snapshotDate": "2026-11-27",
+  "source": "ClinicalTrials.gov & 中国临床试验登记信息平台快照（状态一律未核实，仅供患者复诊对照）",
+  "studies": [
+    {
+      "nctId": "NCT03875235",
+      "recordId": "CTGOV:NCT03875235",
+      "title": "度伐利尤单抗（Durvalumab）联合吉西他滨+顺铂（GemCis）对比安慰剂+GemCis 一线治疗晚期胆道癌（肝内/肝门部/远端胆管癌及胆囊癌）的随机双盲全球 III 期研究（TOPAZ-1）",
+      "fullTitle": "A Phase III Randomized, Double-Blind, Placebo-Controlled Study of Durvalumab in Combination With Gemcitabine Plus Cisplatin in Patients With First-Line Advanced Biliary Tract Cancer (TOPAZ-1)",
+      "conditions": [
+        "Advanced Biliary Tract Cancer",
+        "Intrahepatic Cholangiocarcinoma (iCCA)",
+        "Perihilar Cholangiocarcinoma (Klatskin Tumor)"
+      ],
+      "interventions": [
+        "Durvalumab 1500 mg + Gemcitabine + Cisplatin",
+        "Placebo + Gemcitabine + Cisplatin"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE3",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "hasChinaSite": true,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：≥18岁未经系统治疗的不可切除局晚期或转移性肝内/肝门部/远端胆管癌或胆囊癌，ECOG 0–1，胆道梗阻已充分引流（TBIL ≤2.0×ULN），合并慢性 HBV 者须接受稳定抗病毒治疗；排除：壶腹癌、活动性胆管炎未控制。"
+    },
+    {
+      "nctId": "NCT06033118",
+      "recordId": "CTGOV:NCT06033118",
+      "title": "GEMOX 化疗联合安罗替尼（Anlotinib）与信迪利单抗（Sintilimab）一线治疗晚期混合型肝细胞-胆管细胞癌（cHCC-CCA / cHCC-ICC）的中国多中心 II 期临床研究",
+      "fullTitle": "Phase II Study of Gemcitabine/Oxaliplatin (GEMOX) Combined With Anlotinib and Sintilimab in Advanced Combined Hepatocellular-Cholangiocarcinoma (cHCC-ICC)",
+      "conditions": [
+        "Combined Hepatocellular-Cholangiocarcinoma (cHCC-CCA)",
+        "Mixed Hepatocellular and Intrahepatic Cholangiocarcinoma"
+      ],
+      "interventions": [
+        "GEMOX (Gemcitabine + Oxaliplatin) + Anlotinib + Sintilimab"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE2",
+      "overallStatus": "RECRUITING",
+      "hasChinaSite": true,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：18–75岁经组织病理学与双表型免疫组化（HepPar-1/Arginase-1 与 CK7/CK19）确诊的不可切除或转移性混合型肝细胞-胆管细胞癌（cHCC-CCA），Child-Pugh A级或良好B级（≤7分），HBsAg+ 患者同步口服恩替卡韦/替诺福韦控制 HBV-DNA。"
+    },
+    {
+      "nctId": "NCT03656536",
+      "recordId": "CTGOV:NCT03656536",
+      "title": "佩米替尼（Pemigatinib，选择性 FGFR1–3 抑制剂）对比吉西他滨+顺铂一线治疗携带 FGFR2 基因重排/融合的不可切除或转移性胆管癌的开放标签随机 III 期研究（FIGHT-302）",
+      "fullTitle": "A Phase 3, Open-Label, Randomized, Active-Controlled, Multicenter Study to Evaluate the Efficacy and Safety of Pemigatinib Versus Gemcitabine Plus Cisplatin Chemotherapy in First-Line Treatment of Patients With Unresectable or Metastatic Cholangiocarcinoma With FGFR2 Rearrangement (FIGHT-302)",
+      "conditions": [
+        "Cholangiocarcinoma With FGFR2 Fusion or Rearrangement",
+        "Intrahepatic Cholangiocarcinoma"
+      ],
+      "interventions": [
+        "Pemigatinib (13.5 mg QD)",
+        "Gemcitabine + Cisplatin"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE3",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "hasChinaSite": true,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：≥18岁不可切除或转移性胆管癌，经中心或本地 NGS/FISH 确认携带 FGFR2 融合或重排，基线血清无机磷 ≤ULN（≤1.51 mmol/L），眼科检查排除角膜病变或视网膜色素上皮脱离（RPED）。"
+    },
+    {
+      "nctId": "NCT02989857",
+      "recordId": "CTGOV:NCT02989857",
+      "title": "艾伏尼布（Ivosidenib / AG-120，口服 IDH1 抑制剂）对比安慰剂治疗既往经治携带 IDH1 R132 突变的不可切除或转移性胆管癌的全球 III 期随机对照研究（ClarIDHy）",
+      "fullTitle": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of AG-120 in Previously-Treated Subjects With Nonresectable or Metastatic Cholangiocarcinoma With an IDH1 Mutation (ClarIDHy)",
+      "conditions": [
+        "IDH1-Mutant Cholangiocarcinoma",
+        "Unresectable or Metastatic Intrahepatic Cholangiocarcinoma"
+      ],
+      "interventions": [
+        "Ivosidenib (500 mg QD orally)",
+        "Placebo (crossover permitted upon progression)"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE3",
+      "overallStatus": "COMPLETED",
+      "hasChinaSite": false,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：≥18岁组织学确诊胆管癌且携带 IDH1 R132C/G/H/L/S 突变，既往接受 1–2 线含吉西他滨或氟尿嘧啶方案进展，Child-Pugh A级，QTcF <450 ms。"
+    },
+    {
+      "nctId": "NCT03764293",
+      "recordId": "CTGOV:NCT03764293",
+      "title": "卡瑞利珠单抗（Camrelizumab）联合阿帕替尼（Rivoceranib / Apatinib）对比索拉非尼一线治疗不可切除或转移性肝细胞癌（含伴门脉癌栓与 HBV 相关肝癌）的国际多中心随机 III 期研究（CARES-310）",
+      "fullTitle": "A Randomized, Open-Label, International, Multicenter Phase 3 Study of Camrelizumab Plus Rivoceranib (Apatinib) Versus Sorafenib as First-Line Therapy in Patients With Unresectable Hepatocellular Carcinoma (CARES-310)",
+      "conditions": [
+        "Unresectable Hepatocellular Carcinoma (HCC)",
+        "BCLC Stage B/C with Portal Vein Tumor Thrombus (PVTT)",
+        "HBV-Related Liver Cancer"
+      ],
+      "interventions": [
+        "Camrelizumab (200 mg Q2W) + Rivoceranib/Apatinib (250 mg QD)",
+        "Sorafenib (400 mg BID)"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE3",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "hasChinaSite": true,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：≥18岁不可切除或转移性 HCC（BCLC B 或 C 期，涵盖门静脉分支癌栓 Vp1–Vp3），Child-Pugh A级，胃镜排除未处理的高危食管胃底静脉曲张出血风险，HBV-DNA 经核苷酸类似物规范压制。"
+    },
+    {
+      "nctId": "NCT04482309",
+      "recordId": "CTGOV:NCT04482309",
+      "title": "德曲妥珠单抗（Trastuzumab Deruxtecan, T-DXd，抗 HER2 ADC）用于 HER2 过表达晚期胆道恶性肿瘤（肝门部/肝内胆管癌及胆囊癌）等实体瘤的多中心 II 期研究（DESTINY-PanTumor02）",
+      "fullTitle": "A Phase II, Multicenter, Open-Label Study to Evaluate the Efficacy and Safety of Trastuzumab Deruxtecan (T-DXd, DS-8201a) for the Treatment of Selected HER2-Expressing Tumors Including Biliary Tract Cancer (DESTINY-PanTumor02)",
+      "conditions": [
+        "HER2-Expressing Biliary Tract Cancer (IHC 3+ or IHC 2+)",
+        "Perihilar and Intrahepatic Cholangiocarcinoma",
+        "Gallbladder Cancer"
+      ],
+      "interventions": [
+        "Trastuzumab Deruxtecan (T-DXd 5.4 mg/kg IV Q3W)"
+      ],
+      "studyType": "INTERVENTIONAL",
+      "phase": "PHASE2",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "hasChinaSite": true,
+      "healthyVolunteers": false,
+      "isHepbiliSpecific": true,
+      "summary": "入组：≥18岁经治局晚期或转移性胆道恶性肿瘤，免疫组化 HER2 IHC 3+ 或 IHC 2+，左室射血分数 LVEF ≥50%；排除：既往存在需要激素治疗的非感染性间质性肺病（ILD）/肺炎病史。"
+    }
+  ]
+}
