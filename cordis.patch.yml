@@ -1,0 +1,5 @@
+- insert:
+    - id: hepatobiliary-main
+      name: "@xyb-community/hepatobiliary-workbench"
+      config:
+        root: !!js dshHomePath('hepatobiliary')

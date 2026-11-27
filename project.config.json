@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/hepatobiliary-workbench",
+  "title": "小肝胆宝 · 肝胆癌与混合型肝胆肿瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/hepatobiliary-workbench",
+  "description": "面向肝胆癌（NCCN #16 Hepatobiliary Cancers：cHCC-CCA/肝门部胆管癌/肝内胆管癌伴肝硬化/纤维板层型肝癌）患者与随访的全周期个人健康工作台",
+  "slug": "hepatobiliary-workbench",
+  "targetUsers": "混合型肝胆癌/肝门部胆管癌/肝内胆管癌患者及家属、肝胆外科与肿瘤内科随访医师",
+  "scenario": "AFP+PIVKA-II+CA19-9 双轨监测、mRECIST 活性病灶、Child-Pugh/ALBI 肝储备、胆道支架通畅、HBV-DNA 防再激活与靶免/FGFR2/IDH1 精准随访",
+  "completion": "首诊与分子分型原话、肝胆癌全景看板、9大指标分组追踪（含5点一图秀与离散散点）、手术/介入/靶免记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "cHCC-CCA/胆管癌分型与 Child-Pugh",
+    "双轨标志物与胆红素/HBV 一图秀",
+    "肝切除/TACE-HAIC/靶免与 FGFR2 记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}
